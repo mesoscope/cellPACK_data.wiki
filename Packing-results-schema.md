@@ -108,7 +108,7 @@ interface CurveIngredient extends Ingredient {
   // nbCurve: number; REMOVE
   positions: number[][];
   radii: number[][];
-  curves:  number[][][]; Curves length is the number of curves, and each item is the array of control points
+  curves:  number[][][]; // NEW: Curves length is the number of curves, and each item is the array of control points
   // curve0: number[][];
   // curve1: number[][];
   // curve2: number[][];
