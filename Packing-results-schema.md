@@ -1,4 +1,4 @@
-Current schema: 
+Current schema (derived from looking at results file in this repo): 
 ```TypeScript
 type Position = number[];
 type Rotation = number[][] | number[];
@@ -25,7 +25,7 @@ interface Ingredient {
 interface PointIngredient extends Ingredient {
   results: (Position | Rotation)[];
   encapsulatingRadius?: number;
-  compNum?: number; // I don't know what this is for
+  compNum?: number; // compartment id
 }
 
 interface CurveIngredient extends Ingredient {
@@ -37,7 +37,8 @@ interface CurveIngredient extends Ingredient {
   curve2: number[][];
 }
 
-export interface PackingResultCytoplasme {
+// can be version 0.0
+export interface PackingResultCytoplasme { 
   recipe: RecipeInfo;
   cytoplasme: {
     ingredients: {
@@ -46,6 +47,7 @@ export interface PackingResultCytoplasme {
   };
 }
 
+// can be version 1.0
 export interface PackingResultCompartments {
   recipe: RecipeInfo;
   compartments: {
@@ -66,7 +68,7 @@ export interface PackingResultCompartments {
 
 ```
 
-Proposed changed schema: 
+Proposed changed schema, version 2.0: 
 ```TypeScript
 type Position = number[];
 type Rotation = number[][] | number[];
@@ -97,9 +99,9 @@ interface PointIngredient extends Ingredient {
   results: {
      position: number[]; 
      rotation: number[]
-  }[]; // CHANGE array of objects
+  }[]; // CHANGE array of objects instead of array of arrays (just for clarity)
   encapsulatingRadius?: number;
-  compNum?: number;
+  // compNum?: number; REMOVE
 }
 
 interface CurveIngredient extends Ingredient {
@@ -129,15 +131,15 @@ export interface PackingResult {
 
 interface Compartment {
     name: string; // NEW: name of the compartment, instead of using the object key
-    interior?: boolean
-    surface?: boolean;
+    interior?: boolean; // NEW: whether a compartment has ingredients on the interior
+    surface?: boolean; // NEW: whether a compartment has ingredients on the surface
 }
 
 interface Ingredient {
   name: string;
   version: number; // NEW
-  position: "interior" | "surface"
-  compartment: string;
+  position: "interior" | "surface" // NEW: where in the compartment this ingredient is
+  compartment: string; // NEW: name of the compartment
   source?: {
     mesh?: string; // NEW url to mesh file
     sphereTree: string; // NEW url to sphere tree file
