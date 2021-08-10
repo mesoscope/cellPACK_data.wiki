@@ -124,4 +124,38 @@ export interface PackingResult {
   compartments: Compartment[]; // CHANGE: list of compartments instead of key: value objects
 }
 
+// OR
+
+
+interface Compartment {
+    name: string; // NEW: name of the compartment, instead of using the object key
+    interior?: boolean
+    surface?: boolean;
+}
+
+interface Ingredient {
+  name: string;
+  version: number; // NEW
+  position: "interior" | "surface"
+  compartment: string;
+  source?: {
+    mesh?: string; // NEW url to mesh file
+    sphereTree: string; // NEW url to sphere tree file
+    pdb: string;
+    transform: {
+      center: boolean;
+      translate?: number[];
+      rotate?: number[];
+    };
+  };
+}
+
+export interface PackingResult {
+  version: number; // NEW: create a schema version so if it changes we can keep track of it
+  recipe: RecipeInfo;
+  compartments: Compartment[]; // CHANGE: list of compartments instead of key: value objects, no nested ingredients
+  ingredients: Ingredient[]; // CHANGE: flat list of every packed ingredient, with each ingredient having a "position" and "compartment" attribute
+}
+
+
 ```
