@@ -1,11 +1,162 @@
 1. pull out config options into a separate file (remove from the recipe file and also add our new command line options)
+```Json
+    "config": {
+        "place_method": "RAPID",
+        "overwrite_place_method": true,
+        "live_packing": false,
+        "inner_grid_method": "bhtree",
+        "spacing": 12,
+        "out": "", // if provided, saveResult is
+        "periodic_boundary": false,
+        "bounding_box": [
+            [
+                -2482,
+                -2389,
+                100
+            ],
+            [
+                2495,
+                2466,
+                2181
+            ]
+        ]
+    }
+```
+2. new recipe: 
 
-2. compartments: 
-get rid of the numeral representation, 
-use id,
-and a flag 
-a "Region" class?
+{
+    "version": "1.6",
+    "name": "HIV",
+    "gradients": [
+        {
+            "name": "gradRadSPIKE",
+            "direction": [
+                -480,
+                -480,
+                0
+            ],
+            "radius": 1380,
+            "description": "",
+            "weight_mode": "linear",
+            "pick_mode": "rnd",
+            "gblob": 4,
+            "mode": "radial",
+            "active": true
+        },
+        {
+            "name": "gradRadMA",
+            "direction": [
+                480,
+                480,
+                0
+            ],
+            "radius": 1380,
+            "description": "",
+            "weight_mode": "linear",
+            "pick_mode": "rnd",
+            "gblob": 4,
+            "mode": "radial",
+            "active": true
+        }
+    ],
+    "objects": {
+        "id-high-conc": {
+            ...settings
+        },
+        "HIV1_envelope_Pack_145_0_2_0": {
+            ...settings
+        },
+        "HIV1_envelope_inside": {
+            is_container: true,
+            ...settings,
+            "name": "Blood Plasma",
+            "geometry": {
+                "path": "",
+                "name": "",
+                "format": ""
+            },
+            "available_regions": {
+                "inner-leaflet": {
+                    ...settings,
+                }
+            }
+        },
+        "HIV1_VPU_Hyb_0_1_0":{
+            "jitter_attempts": 10,
+            "orient_bias_range": [-3.1415927, 3.1415927],
+            "rotation_range": 6.2831,
+            "gradient": "",
+            "representations": {
+                "mesh": {
+                    "path": "",
+                    "name": "",
+                    "format": "",
+                    "coordinate_system": "left"
+                },
+                "atomic": {
+                    "id": "",
+                    "format": "pdb"
+                },
+                "packing": {
+                    "path": "autoPACKserver/collisionTrees/",
+                    "name": "HIV1_VPU_Hyb_0_1_0.sph",
+                    "format": "",
+                    "radii": [],
+                    "positions": []
+                }
+            },
+            "cutoff_boundary": 0,
+            "jitter_max": [
+                0.2,
+                0.2,
+                0.01
+            ],
+            "perturb_axis_amplitude": 0.1,
+            "encapsulating_radius": 42,
+            "partners": {
+                "names": [],
+                "probability_binding": 0.5,
+                "positions": [],
+                "excluded_name": [],
+                "probability_repelled": 0.5
+            },
+            "is_attractor": false,
+            "principal_vector": [
+                0,
+                0,
+                1
+            ],
+            "weight": 0.2,
+            "packing_mode": "random",
+            "type": "MultiSphere",
+            "rejection_threshold": 50,
+            "place_type": "pandaBullet",
+            "cutoff_surface": 42,
+            "use_mesh_rb": false,
+            "rotation_axis": []
+        }
+    },
+    "composition": [
+        {
+            "id": "HIV1_envelope_inside",
+            "regions": {
+                "inner-leaflet": [],
+                "surface": [{"id": "HIV1_envelope_Pack_145_0_2_0", "count": 0, "priority": -1}],
+                "interior": ["HIV1_envelope_Pack_145_0_2_0"]
+            }
+        },
+        {
+            "id": "HIV1_envelope_Pack_145_0_2_0",
+            "regions": {
+                "inner-leaflet": [],
+                "surface": [
+                    "HIV1_envelope_Pack_145_0_2_0"
+                ],
+                "interior": [
+                    "HIV1_envelope_Pack_145_0_2_0"
+                ]
+            }
+        }
 
-
-Compartment 
-name: 
+    ]
+}
