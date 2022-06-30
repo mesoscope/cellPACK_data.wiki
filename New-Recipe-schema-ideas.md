@@ -117,21 +117,20 @@
             "partners": {
                 "names": [],
                 "probability_binding": 0.5,
-                "positions": [],
-                "excluded_name": [],
-                "probability_repelled": 0.5
+                "positions": [], // what is this used for? is it a relative position?
+                "excluded_names": [],
+                "probability_repelled": 0.5,
+                "weight": 0.2,
             },
-            "is_attractor": false,
             "principal_vector": [
                 0,
                 0,
                 1
             ],
-            "weight": 0.2,
             "packing_mode": "random",
-            "type": "MultiSphere",
+            "type": "multi_sphere",
             "rejection_threshold": 50,
-            "place_type": "pandaBullet",
+            "place_type": "panda_bullet",
             "cutoff_surface": 42,
             "use_mesh_rb": false,
             "rotation_axis": []
