@@ -142,6 +142,10 @@
              "inherit": [path_to_database]
     },
     "composition": [
+        {   "id": "top_level", // this is the root of the tree (ie holds all other containers), it will get the bounding box as it's geo
+            "regions: {
+                "interior": ["HIV1_envelope_inside", "HIV1_envelope_Pack_145_0_2_0", "result_file.json"]
+                
         {
             "id": "HIV1_envelope_inside",
             "regions": {
