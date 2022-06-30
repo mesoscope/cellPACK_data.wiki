@@ -26,6 +26,7 @@
 ```Json
 {
     "version": "1.6",
+    "format_version": "2", 
     "name": "HIV",
     "gradients": [
         {
