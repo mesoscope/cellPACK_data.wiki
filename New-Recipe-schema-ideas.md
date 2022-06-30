@@ -83,6 +83,7 @@
             }
         },
         "HIV1_VPU_Hyb_0_1_0":{
+            "version": 1,
             "jitter_attempts": 10,
             "orient_bias_range": [-3.1415927, 3.1415927],
             "rotation_range": 6.2831,
@@ -134,14 +135,18 @@
             "cutoff_surface": 42,
             "use_mesh_rb": false,
             "rotation_axis": []
-        }
+        },
+         // use this format to over write specific keys while using the database defaults for everything else
+        "database_ingredient": {
+             "mesh": "new_mesh", 
+             "inherit": [path_to_database]
     },
     "composition": [
         {
             "id": "HIV1_envelope_inside",
             "regions": {
                 "inner-leaflet": [],
-                "surface": [{"id": "HIV1_envelope_Pack_145_0_2_0", "count": 0, "priority": -1}],
+                "surface": [{"id": "HIV1_envelope_Pack_145_0_2_0", "count": 0, "priority": -1, version: "1"}],
                 "interior": ["HIV1_envelope_Pack_145_0_2_0"]
             }
         },
