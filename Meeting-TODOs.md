@@ -21,12 +21,11 @@ Improvements:
 * Representations are grouped and clearer
 * Reusing ingredients (clearer)
 * Separate object and composition section
-
 - Pull out non intrinsic properties (ie count/priority)
-Separate out non intrinsic properties of the recipe (config file)
-Over ride specific settings of an ingredient 
-Less repetitive properties/ less room for human error 
- - key names, flags, radii/ecap radius etc 
-Generalize representations for regions
+    - Separate out non intrinsic properties of the recipe (config file)
+- Over ride specific settings of an ingredient 
+    - Less repetitive properties/ less room for human error 
+- key names, flags, radii/ecap radius etc 
+-Generalized representations for regions
 
 List of deprecated features
