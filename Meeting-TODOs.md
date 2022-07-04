@@ -2,15 +2,15 @@
 3 containers
 ingredients: 3 different sized spheres (single sphere), one with a sphere tree (multi sphere)
 - cystoplasme: 
-    - sphere tree (C)
+    - sphere tree A (sphere_tree_A.sph)
 - compartment A
-    - interior: sphere A
-    - surface: sphere B 
+    - interior: sphere A (radius 25)
+    - surface: sphere B (radius 50)
 - compartment B
-    - interior: sphere A
-    - surface: sphere C
+    - interior: sphere A (radius 25)
+    - surface: sphere C (radius 
 - compartment C
-    - interior: sphere B
+    - interior: sphere B (radius 25)
 
 ## New schema example
 1. 3 containers (identical to the old example)
