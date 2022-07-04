@@ -8,7 +8,7 @@ ingredients: 3 different sized spheres (single sphere), one with a sphere tree (
     - surface: sphere B (radius 50)
 - compartment B
     - interior: sphere A (radius 25)
-    - surface: sphere C (radius 
+    - surface: sphere C (radius 75)
 - compartment C
     - interior: sphere B (radius 25)
 
