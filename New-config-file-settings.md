@@ -1,7 +1,7 @@
 |Old recipe options   |  New config file   | New recipe settings | 
 |---|---|---|
 | ~~`saveResult`~~ | If an `out` file is provided, then save
-| ~~`resultfile`~~ | `out` |
+| ~~`resultfile`~~ | `out` complete path including a file name and extension (will determine the format) |
 | ~~`EnviroOnly`~~ | Removed, is set in the code but never read from the recipe | 
 | ~~`cancelDialog`~~ | Removed, is set in the code but never read from the recipe | 
 | ~~`pickWeightedIngr`~~ | Removed, is always set to true | 
