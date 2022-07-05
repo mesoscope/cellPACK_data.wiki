@@ -1,6 +1,4 @@
 ## Old schema example:
-3 containers
-ingredients: 3 different sized spheres (single sphere), one with a sphere tree (multi sphere)
 - cystoplasme: 
     - sphere tree A (sphere_tree_A.sph)
 - compartment A
@@ -15,9 +13,10 @@ ingredients: 3 different sized spheres (single sphere), one with a sphere tree (
 [Example recipe link](https://alleninstitute-my.sharepoint.com/:u:/g/personal/saurabh_mogre_alleninstitute_org/Ednj-_S2kalIr71KFcbgmxcBxbDy9m2qBPXeHT5PJ0QD_g?e=gHvfzE)
 
 ## New schema example
-1. 3 containers (identical to the old example)
+1. config file
+2. 3 containers (identical to the old example)
 2. 1 nested (couldn't do before)
-3. config file
+
 
 Improvements:
 - Representations are grouped and clearer
