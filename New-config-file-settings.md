@@ -1,4 +1,4 @@
-|Old recipe   |  New config file   | New recipe settings | 
+|Old recipe options   |  New config file   | New recipe settings | 
 |---|---|---|
 | ~~`saveResult`~~ | If an `out` file is provided, then save
 | ~~`resultfile`~~ | `out` |
