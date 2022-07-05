@@ -13,7 +13,7 @@
 [Example recipe link](https://alleninstitute-my.sharepoint.com/:u:/g/personal/saurabh_mogre_alleninstitute_org/Ednj-_S2kalIr71KFcbgmxcBxbDy9m2qBPXeHT5PJ0QD_g?e=gHvfzE)
 
 ## New schema example
-1. config file
+1. config file (List of deprecated features) 
 2. 3 containers (identical to the old example)
 2. 1 nested (couldn't do before)
 
@@ -29,4 +29,3 @@ Improvements:
 - key names, flags, radii/ecap radius etc 
 - Generalized representations for regions
 
-List of deprecated features
