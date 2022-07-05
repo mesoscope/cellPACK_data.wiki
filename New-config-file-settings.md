@@ -15,7 +15,7 @@
 | ~~`computeGridParams`~~ | Removed, is never read from the recipe | 
 | ~~`windowsSize`~~ | Removed, is never read from the recipe | 
 | `runTimeDisplay` | `live_packing`| 
-| `placeMethod` | `place_method` Optional `enum`_. One of `"jitter"`, `"spheresSST"`, `"pandaBullet"`.. Default: `"jitter"` |
+| `placeMethod` | `place_methods` Can be either a single setting or a list of methods to run Default: `"jitter"` |
 | ~~`use_gradient`~~ | Removed, if gradient is included, will be used |
 | `gradients` | | `gradients`|
 | `innerGridMethod` | `inner_grid_method` |
@@ -23,6 +23,8 @@
 | `use_periodicity` | `use_periodicity` |
 | ~~`_timer`~~ | Removed |
 | ~~`_hackFreepts`~~ | Removed |
+|| `dimensions` : Default to 3 |
+|| 
 
 
 ``` JSON
