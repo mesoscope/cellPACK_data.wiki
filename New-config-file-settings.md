@@ -1,0 +1,50 @@
+|Old recipe   |  New config file   | New recipe settings | 
+|---|---|---|
+| ~~`saveResult`~~ | If an `out` file is provided, then save
+| ~~`resultfile`~~ | `out` |
+| ~~`EnviroOnly`~~ | Removed, is set in the code but never read from the recipe | 
+| ~~`cancelDialog`~~ | Removed, is set in the code but never read from the recipe | 
+| ~~`pickWeightedIngr`~~ | Removed, is always set to true | 
+| `pickRandPt` | `ordered_packing`, optional boolean, set to false | 
+| ~~`ingrLookForNeighbours`~~ | Removed, inferred from the presence of these settings |
+| `overwritePlaceMethod` | `overwrite_place_method`|
+| `boundingBox`| `bounding_box`|
+| ~~`smallestProteinSize`~~ | Removed, is calculated |
+| | `spacing`: new, to set the grid spacing independent of ingredient size |
+| ~~`largestProteinSize`~~ | Removed, is calculated |
+| ~~`computeGridParams`~~ | Removed, is never read from the recipe | 
+| ~~`windowsSize`~~ | Removed, is never read from the recipe | 
+| `runTimeDisplay` | `live_packing`| 
+| `placeMethod` | `place_method` Optional `enum`_. One of `"jitter"`, `"spheresSST"`, `"pandaBullet"`.. Default: `"jitter"` |
+| ~~`use_gradient`~~ | Removed, if gradient is included, will be used |
+| `gradients` | | `gradients`|
+| `innerGridMethod` | `inner_grid_method` |
+| ~~`freePtsUpdateThreshold`~~ | Removed,  never read from the file|
+| `use_periodicity` | `use_periodicity` |
+| ~~`_timer`~~ | Removed |
+| ~~`_hackFreepts`~~ | Removed |
+
+
+``` JSON
+"config": {
+        "place_method": "RAPID",
+        "overwrite_place_method": true,
+        "live_packing": false,
+        "inner_grid_method": "bhtree",
+        "spacing": 12,
+        "out": "", 
+        "periodic_boundary": false,
+        "bounding_box": [
+            [
+                -2482,
+                -2389,
+                100
+            ],
+            [
+                2495,
+                2466,
+                2181
+            ]
+        ]
+    }
+```
