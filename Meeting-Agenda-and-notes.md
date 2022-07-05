@@ -13,7 +13,7 @@
 [Example recipe link](https://alleninstitute-my.sharepoint.com/:u:/g/personal/saurabh_mogre_alleninstitute_org/Ednj-_S2kalIr71KFcbgmxcBxbDy9m2qBPXeHT5PJ0QD_g?e=gHvfzE)
 
 ## New schema example
-1. config file (List of deprecated features) 
+1. config file (List of deprecated features) [Table of options](https://github.com/mesoscope/cellPACK_data/wiki/Comparison-of-old-recipe-options-and-new-config-file)
 2. 3 containers (identical to the old example)
 2. 1 nested (couldn't do before)
 
