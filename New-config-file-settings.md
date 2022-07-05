@@ -1,7 +1,7 @@
 |Old recipe options   |  New config file   | New recipe settings | 
 |---|---|---|
 | ~~`saveResult`~~ | If an `out` file is provided, then save
-| ~~`resultfile`~~ | `out` complete path including a file name and extension (will determine the format) |
+| ~~`resultfile`~~ | `out`: folder to save result files to  |
 | ~~`EnviroOnly`~~ | Removed, is set in the code but never read from the recipe | 
 | ~~`cancelDialog`~~ | Removed, is set in the code but never read from the recipe | 
 | ~~`pickWeightedIngr`~~ | Removed, is always set to true | 
@@ -24,7 +24,9 @@
 | ~~`_timer`~~ | Removed |
 | ~~`_hackFreepts`~~ | Removed |
 || `dimensions` : Default to 3 |
-|| 
+|| `format`: format for the results file, default to `simularium` |
+|| `show_grid_plot` : default to false, plots grid values via plotly | 
+|| `save_analyze_results`: default to false, saves analysis plots to out folder |
 
 
 ``` JSON
