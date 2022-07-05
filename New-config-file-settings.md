@@ -52,3 +52,8 @@
         ]
     }
 ```
+Current command line: 
+`~ analyze -p jitter -f json  -np -r /Users/meganriel-mehan/dev/allen-inst/cellPack/cellpack/cellpack/test-recipes/partner_packing.json`
+
+New command line proposal: 
+`~ pack -r PATH_TO_RECIPE -c PATH_TO_CONFIG`
