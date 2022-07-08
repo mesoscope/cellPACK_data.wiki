@@ -27,6 +27,7 @@
 || `format`: format for the results file, default to `simularium` |
 || `show_grid_plot` : default to false, plots grid values via plotly | 
 || `save_analyze_results`: default to false, saves analysis plots to out folder |
+|| `show_grid`: in 2D will use plotly to show grid, in 3D will add objects to the scene |
 
 
 ``` JSON
