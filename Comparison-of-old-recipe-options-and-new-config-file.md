@@ -53,6 +53,10 @@
         ]
     }
 ```
+
+TODO: add version to config file
+
+
 Current command line: 
 
 `~ analyze -p jitter -f json  -np -r /Users/meganriel-mehan/dev/allen-inst/cellPack/cellpack/cellpack/test-recipes/partner_packing.json`
