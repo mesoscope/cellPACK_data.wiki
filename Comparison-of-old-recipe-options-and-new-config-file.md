@@ -23,7 +23,7 @@
 | `use_periodicity` | `use_periodicity` |
 | ~~`_timer`~~ | Removed |
 | ~~`_hackFreepts`~~ | Removed |
-|| `dimensions` : Default to 3 |
+|`dimensions`| Removed, derive from bounding box |
 || `format`: format for the results file, default to `simularium` |
 || `show_grid_plot` : default to false, plots grid values via plotly | 
 || `save_analyze_results`: default to false, saves analysis plots to out folder |
