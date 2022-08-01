@@ -1,55 +1,55 @@
 ## Default Ingredient
 Property name (old schema) | Property name (new schema)   | Description | 
 |---|---|---|
-coordsystem
+coordsystem | coord_system | 'left' or 'right' depending on generating software
 cutoff_boundary
 cutoff_surface
-distExpression
-distFunction
-encapsulatingRadius
+distExpression | distance_expression | Used to calculate weights as a function of distance. `overwrite_distFunc` is always true so this does not get used
+distFunction | distance_function | Used to calculate weights as a function of distance. `overwrite_distFunc` is always true so this does not get used
+encapsulatingRadius | encapsulating_radius | radius of the smallest sphere that completely encapsulates the ingredient
 excluded_partners_name
 force_random
 gradient
-isAttractor
-jitterMax
-meshFile
-meshName
-meshObject
-meshType
+isAttractor | is_attractor
+jitterMax | max_jitter | vector with maximum jitter distance in units of grid spacing
+meshFile | mesh_file
+meshName | mesh_name
+meshObject | mesh_object
+meshType | mesh_type
 molarity
 name
-nbJitter
-nbMol
+nbJitter | num_jitter | number of jitter attempts
+nbMol | count | discrete number of entities, overrides molarity (?)
 offset
-orientBiasRotRangeMax
-orientBiasRotRangeMin
-overwrite_distFunc
-packingMode
-packingPriority
+orientBiasRotRangeMax | max_rot_range_orient_bias | maximum of the rotation range for orientation bias
+orientBiasRotRangeMin | min_rot_range_orient_bias | minimum of the rotation range for orientation bias
+overwrite_distFunc | overwrite_dist_func
+packingMode | packing_mode
+packingPriority | packing_priority
 partners_name
 partners_position
 partners_weight
 pdb
-perturbAxisAmplitude
-placeType
-position
-positions
-positions2
-principalVector
+perturbAxisAmplitude | perturb_axis_amplitude
+placeType | place_type
+position | | Need disambiguation between `position`, `positions`, `positions2`
+positions | | Need disambiguation between `position`, `positions`, `positions2`
+positions2 | | Need disambiguation between `position`, `positions`, `positions2`
+principalVector | principal_vector
 proba_binding
 proba_not_binding
 properties
-radii
-radius
-rejectionThreshold
+radii | | Need disambiguation between `radii`, `radius`
+radius | | Need disambiguation between `radii`, `radius`
+rejectionThreshold | rejection_threshold
 resolution_dictionary
-rotAxis
-rotRange
+rotAxis | rotation_axis
+rotRange | rotation_range
 source
-sphereFile
-Type
-useOrientBias
-useRotAxis
+sphereFile | sphere_file
+Type | type
+useOrientBias | | should be removed (?)
+useRotAxis | use_rotation_axis
 weight
 
 ## Sphere
