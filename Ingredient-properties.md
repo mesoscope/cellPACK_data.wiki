@@ -6,7 +6,7 @@ cutoff_boundary
 cutoff_surface
 distExpression | distance_expression | Used to calculate weights as a function of distance. `overwrite_distFunc` is always true so this does not get used
 distFunction | distance_function | Used to calculate weights as a function of distance. `overwrite_distFunc` is always true so this does not get used
-encapsulatingRadius | encapsulating_radius | radius of the smallest sphere that completely encapsulates the ingredient
+encapsulatingRadius | removed from input props, calculated instead | radius of the smallest sphere that completely encapsulates the ingredient
 excluded_partners_name
 force_random
 gradient
