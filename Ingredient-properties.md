@@ -1,7 +1,7 @@
 ## Default Ingredient
 Property name (old schema) | Property name (new schema)   | Description | 
 |---|---|---|
-coordsystem | coord_system | 'left' or 'right' depending on generating software
+coordsystem | Moved to `representations`: coordinate_system | 'left' or 'right' depending on generating software
 cutoff_boundary
 cutoff_surface
 distExpression | distance_expression | Used to calculate weights as a function of distance. `overwrite_distFunc` is always true so this does not get used
@@ -12,10 +12,10 @@ force_random
 gradient
 isAttractor | is_attractor
 jitterMax | max_jitter | vector with maximum jitter distance in units of grid spacing
-meshFile | mesh_file
-meshName | mesh_name
-meshObject | mesh_object
-meshType | mesh_type
+meshFile | Moved to `representations` |
+meshName | Moved to `representations` |
+meshObject | Moved to `representations` |
+meshType | Moved to `representations` |
 molarity
 name
 nbJitter | num_jitter | number of jitter attempts
@@ -29,7 +29,7 @@ packingPriority | packing_priority
 partners_name
 partners_position
 partners_weight
-pdb
+pdb | Moved to `representations` |
 perturbAxisAmplitude | perturb_axis_amplitude
 placeType | place_type
 position | | Need disambiguation between `position`, `positions`, `positions2`
@@ -39,7 +39,7 @@ principalVector | principal_vector
 proba_binding
 proba_not_binding
 properties
-radii | | Need disambiguation between `radii`, `radius`
+radii | Removed for general, only in multi_sphere represenations | Need disambiguation between `radii`, `radius`
 radius | | Need disambiguation between `radii`, `radius`
 rejectionThreshold | rejection_threshold
 resolution_dictionary
@@ -51,6 +51,32 @@ Type | type
 useOrientBias | | should be removed (?)
 useRotAxis | use_rotation_axis
 weight
+
+
+```Json
+            "representations": {
+                "mesh": {
+                    "path": "",
+                    "name": "",
+                    "format": "",
+                    "coordinate_system": "left"
+                },
+                "atomic": {
+                    "id": "1hbv",
+                    "format": "pdb"
+                },
+                "packing": {
+                    "path": "autoPACKserver/collisionTrees/",
+                    "name": "HIV1_VPU_Hyb_0_1_0.sph",
+                    "format": "sph",
+                }
+                // OR 
+                "packing": {
+                    "radii": [],
+                    "positions": []
+                }
+            },
+```
 
 ## Sphere
 Property name (old schema) | Property name (new schema)   | Description | 
