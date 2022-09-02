@@ -21,8 +21,8 @@ name
 nbJitter | num_jitter | number of jitter attempts
 nbMol | count | discrete number of entities, overrides molarity (?)
 offset
-~~`orientBiasRotRangeMax`~~ | changed too an array orient_bias_rot_range | maximum of the rotation range for orientation bias
-~~`orientBiasRotRangeMin`~~ | changed too an array orient_bias_rot_range | minimum of the rotation range for orientation bias
+~~`orientBiasRotRangeMax`~~ | changed too an array `orient_bias_range` | maximum of the rotation range for orientation bias
+~~`orientBiasRotRangeMin`~~ | changed too an array `orient_bias_range` | minimum of the rotation range for orientation bias
 overwrite_distFunc | overwrite_dist_func
 packingMode | packing_mode
 packingPriority | packing_priority
