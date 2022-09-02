@@ -75,6 +75,12 @@ weight
                     "id": "1hbv",
                     "format": "pdb"
                 },
+                // OR 
+                "atomic": {
+                    "path": "",
+                    "name": "",
+                    "format": "",
+                },
                 "packing": {
                     "path": "autoPACKserver/collisionTrees/",
                     "name": "HIV1_VPU_Hyb_0_1_0.sph",
