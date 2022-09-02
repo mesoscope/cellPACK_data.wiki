@@ -61,6 +61,7 @@ weight
                 "probability_repelled": 0.5,
                 "weight": 0.2,
             },
+```
 
 ```Json
             "representations": {
