@@ -8,7 +8,15 @@
         "spacing": 12,
         "out": "", // if provided, saveResult is
         "periodic_boundary": false,
-        "bounding_box": [
+    }
+```
+2. new recipe: 
+```Json
+{
+    "version": "1.6",
+    "format_version": "2", 
+    "name": "HIV",
+    "bounding_box": [
             [
                 -2482,
                 -2389,
@@ -19,15 +27,7 @@
                 2466,
                 2181
             ]
-        ]
-    }
-```
-2. new recipe: 
-```Json
-{
-    "version": "1.6",
-    "format_version": "2", 
-    "name": "HIV",
+        ],
     "gradients": [
         {
             "name": "gradRadSPIKE",
