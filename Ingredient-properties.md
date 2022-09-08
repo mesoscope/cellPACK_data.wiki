@@ -18,7 +18,7 @@ jitterMax | max_jitter | vector with maximum jitter distance in units of grid sp
 ~~`meshObject`~~ | Moved to `representations` |
 ~~`meshType`~~ | Moved to `representations` |
 molarity
-~~`name`~~ | the key is the name |
+~~`name`~~ | Removed from recipes, the key is the name |
 nbJitter | jitter_attempts | number of jitter attempts
 nbMol | count | discrete number of entities, overrides molarity (?)
 offset
@@ -27,6 +27,7 @@ offset
 overwrite_distFunc | overwrite_distance_function
 packingMode | packing_mode
 packingPriority | packing_priority
+++ partners | Class Partners, see below |
 ~~`partners_name`~~ | moved to `partners.name`
 ~~`partners_position`~~ | moved to `partners.position`
 ~~`partners_weight`~~ | moved to `partners.weight`
