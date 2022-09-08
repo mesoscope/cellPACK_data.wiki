@@ -1,10 +1,10 @@
 ## Default Ingredient
 Property name (old schema) | Property name (new schema)   | Description | 
 |---|---|---|
-"color"|| [r, g, b]
+`color`|| [r, g, b]
  ~~`coordsystem`~~ | Moved to `representations`: coordinate_system | 'left' or 'right' depending on generating software
-cutoff_boundary
-cutoff_surface
+`cutoff_boundary`
+`cutoff_surface`
 distExpression | distance_expression | Used to calculate weights as a function of distance. `overwrite_distFunc` is always true so this does not get used
 distFunction | distance_function | Used to calculate weights as a function of distance. `overwrite_distFunc` is always true so this does not get used
  ~~`encapsulatingRadius`~~ | removed from input props, calculated instead | radius of the smallest sphere that completely encapsulates the ingredient
