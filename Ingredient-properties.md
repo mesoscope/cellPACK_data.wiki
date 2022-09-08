@@ -106,7 +106,8 @@ weight
             },
 ```
 
-## Sphere
+## single_sphere
+#### required attributes: `radius`: `number`
 Property name (old schema) | Property name (new schema)   | Description | 
 |---|---|---|
 
@@ -114,14 +115,13 @@ Property name (old schema) | Property name (new schema)   | Description |
 Property name (old schema) | Property name (new schema)   | Description | 
 |---|---|---|
 
-## Mesh (?)
-Property name (old schema) | Property name (new schema)   | Description | 
-|---|---|---|
 
 ## Grow/Cylinder
 Property name (old schema) | Property name (new schema)   | Description | 
 |---|---|---|
 
 ## Cube
+#### required attributes: `bounds`: `[[number, number, number], [number, number, number]]`
+
 Property name (old schema) | Property name (new schema)   | Description | 
 |---|---|---|
