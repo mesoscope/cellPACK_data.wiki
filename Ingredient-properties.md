@@ -25,6 +25,7 @@ offset
 ~~`orientBiasRotRangeMax`~~ | changed too an array `orient_bias_range` | maximum of the rotation range for orientation bias
 ~~`orientBiasRotRangeMin`~~ | changed too an array `orient_bias_range` | minimum of the rotation range for orientation bias
 overwrite_distFunc | overwrite_distance_function
+~~`packing`~~ | Old attribute, replaces with packingMode
 packingMode | packing_mode
 packingPriority | packing_priority
 ++ partners | Class Partners, see below |
