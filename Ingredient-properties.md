@@ -1,6 +1,7 @@
 ## Default Ingredient
 Property name (old schema) | Property name (new schema)   | Description | 
 |---|---|---|
+"color"|| [r, g, b]
  ~~`coordsystem`~~ | Moved to `representations`: coordinate_system | 'left' or 'right' depending on generating software
 cutoff_boundary
 cutoff_surface
@@ -17,13 +18,13 @@ jitterMax | max_jitter | vector with maximum jitter distance in units of grid sp
 ~~`meshObject`~~ | Moved to `representations` |
 ~~`meshType`~~ | Moved to `representations` |
 molarity
-name
-nbJitter | num_jitter | number of jitter attempts
+~~`name`~~ | the key is the name |
+nbJitter | jitter_attempts | number of jitter attempts
 nbMol | count | discrete number of entities, overrides molarity (?)
 offset
 ~~`orientBiasRotRangeMax`~~ | changed too an array `orient_bias_range` | maximum of the rotation range for orientation bias
 ~~`orientBiasRotRangeMin`~~ | changed too an array `orient_bias_range` | minimum of the rotation range for orientation bias
-overwrite_distFunc | overwrite_dist_func
+overwrite_distFunc | overwrite_distance_function
 packingMode | packing_mode
 packingPriority | packing_priority
 ~~`partners_name`~~ | moved to `partners.name`
@@ -32,20 +33,21 @@ packingPriority | packing_priority
 pdb | Moved to `representations` |
 perturbAxisAmplitude | perturb_axis_amplitude
 placeType | place_type
-position | | Need disambiguation between `position`, `positions`, `positions2`
-positions | | Need disambiguation between `position`, `positions`, `positions2`
-positions2 | | Need disambiguation between `position`, `positions`, `positions2`
+~~`position`~~ | Moved to specific subtypes| Need disambiguation between `position`, `positions`, `positions2`
+~~`positions`~~ | Moved to specific subtypes| Need disambiguation between `position`, `positions`, `positions2`
+~~`positions2`~~ | Moved to specific subtypes| Need disambiguation between `position`, `positions`, `positions2`
 principalVector | principal_vector
-proba_binding
-proba_not_binding
-properties
-radii | Removed for general, only in multi_sphere represenations | Need disambiguation between `radii`, `radius`
-radius | | Need disambiguation between `radii`, `radius`
-rejectionThreshold | rejection_threshold
+~~`proba_binding`~~| moved to `partners.probability_binding`
+~~`proba_not_binding`~~ | moved to `partners.probability_repelled`
+~~`properties`~~
+~~`radii`~~ | Removed for general, only in multi_sphere represenations | Need disambiguation between `radii`, `radius`
+~~`rradius`~~ | Moved to specific subtypes | Need disambiguation between `radii`, `radius`
+`rejectionThreshold` | `rejection_threshold`
+++ `representations`
 resolution_dictionary
 rotAxis | rotation_axis
 rotRange | rotation_range
-source
+~~`source`~~  | moved to `representations`
 ~~`sphereFile`~~ | moved to `representations`
 Type | type
 useOrientBias | | should be removed (?)
