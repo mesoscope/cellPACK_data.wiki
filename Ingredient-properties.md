@@ -30,7 +30,7 @@ packingPriority | packing_priority
 ~~`partners_name`~~ | moved to `partners.name`
 ~~`partners_position`~~ | moved to `partners.position`
 ~~`partners_weight`~~ | moved to `partners.weight`
-pdb | Moved to `representations` |
+~~`pdb`~~ | Moved to `representations` |
 perturbAxisAmplitude | perturb_axis_amplitude
 placeType | place_type
 ~~`position`~~ | Moved to specific subtypes| Need disambiguation between `position`, `positions`, `positions2`
@@ -75,7 +75,21 @@ weight
                 },
                 "atomic": {
                     "id": "1hbv",
-                    "format": "pdb"
+                    "format": "pdb",
+                    "transform": { // optional 
+                        "center": true,
+                        "translate": [
+                            55.3107,
+                            -0.0190,
+                            -50.2087
+                        ],
+                        "rotate": [
+                            0.98901586336191682,
+                            -0.0,
+                            -0.14780941112961066,
+                            -0.0
+                        ]
+                    }
                 },
                 // OR 
                 "atomic": {
