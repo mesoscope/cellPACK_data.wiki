@@ -17,17 +17,17 @@ jitterMax | max_jitter | vector with maximum jitter distance in units of grid sp
 ~~`meshName`~~ | Moved to `representations.mesh.name` (should be the file name) |
 ~~`meshObject`~~ | removed|
 ~~`meshType`~~ | Moved to `representations.mesh.format` |
-molarity
+molarity | moved to "composition" info
 ~~`name`~~ | Removed from recipes, the key is the name |
 nbJitter | jitter_attempts | number of jitter attempts
-nbMol | count | discrete number of entities, overrides molarity (?)
+nbMol | `count` and moved to "composition" info | discrete number of entities, overrides molarity (?)
 offset
 ~~`orientBiasRotRangeMax`~~ | changed to an array `orient_bias_range[1]` | maximum of the rotation range for orientation bias
 ~~`orientBiasRotRangeMin`~~ | changed to an array `orient_bias_range[0]` | minimum of the rotation range for orientation bias
 overwrite_distFunc | overwrite_distance_function
 ~~`packing`~~ | Old attribute, replaced with `packing_mode`
 packingMode | packing_mode
-packingPriority | packing_priority
+packingPriority | `priority` and moved to "composition" info
 ++ partners | Class Partners, see below |
 ~~`partners_name`~~ | moved to `partners.name`
 ~~`partners_position`~~ | moved to `partners.position`
