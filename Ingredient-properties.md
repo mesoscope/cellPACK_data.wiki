@@ -1,8 +1,8 @@
 ## Default Ingredient
-Property name (old schema) | Property name (new schema)   | Description | 
+Property name (old schema) | Property name (new schema)   | Description | New Location 
 |---|---|---|
 `color`|| [r, g, b]
- ~~`coordsystem`~~ | Moved to `representations.mesh.coordinate_system`: coordinate_system | 'left' or 'right' depending on generating software
+ ~~`coordsystem`~~ | coordinate_system | 'left' or 'right' depending on generating software | Moved to `representations.mesh.coordinate_system`
 `cutoff_boundary`
 `cutoff_surface`
 distExpression | distance_expression | Used to calculate weights as a function of distance. `overwrite_distFunc` is always true so this does not get used
