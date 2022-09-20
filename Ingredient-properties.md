@@ -27,7 +27,7 @@ offset
 overwrite_distFunc | overwrite_distance_function
 ~~`packing`~~ | Old attribute, replaced with `packing_mode`
 packingMode | packing_mode
-packingPriority | `priority` and moved to "composition" info
+packingPriority | `priority` | | moved to "composition" info
 ++ partners | Class Partners, see below |
 ~~`partners_name`~~ | `name`| | moved to `partners.names`
 ~~`partners_position`~~ | `position` | | moved to `partners.position`
