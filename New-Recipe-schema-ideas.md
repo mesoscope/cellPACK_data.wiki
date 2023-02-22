@@ -170,3 +170,117 @@
     ]
 }
 ```
+
+## Gradient schema
+Schema v1 example: 
+```JSON
+"gR": {
+     "direction": [
+                0,
+                0,
+                0
+            ],
+            "radius": 1412.2,
+            "description": "",
+            "weight_mode": "square",
+            "pick_mode": "rnd",
+            "gblob": 4,
+            "mode": "radial"
+        }   
+```
+Available options:
+```JSON
+"mode": {
+                "name": "mode",
+                "values": ["X","Y","Z","-X","-Y","-Z","direction","radial","surface"],
+                "default": "X",
+                "type": "list",
+                "description": "gradient direction",
+                "min": 0,
+                "max": 0,
+            },
+            "weight_mode": {
+                "name": "weight_mode",
+                "values": ["linear", "square", "cube", "gauss", "half-gauss"],
+                "default": "linear",
+                "type": "list",
+                "description": "calcul of the weight method",
+                "min": 0,
+                "max": 0,
+            },
+            "pick_mode": {
+                "name": "weight_mode",
+                "values": self.list_weight_mode,
+                "default": "linear",
+                "type": "list",
+                "description": "picking random weighted method",
+                "min": 0,
+                "max": 0,
+            },
+            "direction": { // Only for X, Y, Z direction gradients
+                "name": "direction",
+                "value": [0.5, 0.5, 0.5],
+                "default": [0.5, 0.5, 0.5],
+                "type": "vector",
+                "description": "gradient custom direction",
+                "min": -2000.0,
+                "max": 2000.0,
+            },
+            "description": {
+                "name": "description",
+                "value": self.description,
+                "default": "a gradient",
+                "type": "label",
+                "description": None,
+                "min": 0,
+                "max": 0,
+            },
+            "radius": { // Only for radial gradient mode
+                "name": "radius",
+                "value": self.radius,
+                "default": 100.0,
+                "type": "float",
+                "description": "radius for the radial mode",
+                "min": 0,
+                "max": 2000.0,
+            },
+            "gblob": {  // Only for gaussian weight modes
+                "name": "gblob",
+                "value": self.gblob,
+                "default": 4.0,
+                "type": "float",
+                "description": "bobliness the gaussian mode",
+                "min": 0.1,
+                "max": 2000.0,
+            },
+            "surface_name": {  // Only for surface gradient mode
+                "value": name of mesh to calculate surface distance from
+            },
+            "scale_to_next_surface": {  // Only for surface gradient mode
+                "value": boolean, whether to scale distances
+            }
+```
+
+Proposed changes:
+
+1. Add a key in the gradient called `mode_settings` which contains all the settings specific to that gradient mode
+1. Validate the `mode_settings` at the time of gradient creation, and check if there are missing or incorrect values
+1. Example for gradient surface mode:
+```JSON
+{
+    "gradient": {
+        "mode": "surface"
+    },
+    "mode_settings":{
+        "object": "nucleus",
+        "scale_distances_between": [
+            "name_of_end_surface_1",
+            "nucleus", // if the object itself is in this list, scale to object center
+            "name_of_end_surface_2",
+            "..."
+        ] // If only one value is provided, just scale to that surface, all other grid points get 0 weight
+    }
+}
+```
+1. Do the extra scaling calculations while initializing gradients instead of in `Compartment.py`?
+    1. Consider pulling in gradient options into `Compartment.py` to calculate distances accordingly.
