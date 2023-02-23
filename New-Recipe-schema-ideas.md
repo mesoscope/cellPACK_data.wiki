@@ -284,3 +284,4 @@ Proposed changes:
 ```
 1. Do the extra scaling calculations while initializing gradients instead of in `Compartment.py`?
     1. Consider pulling in gradient options into `Compartment.py` to calculate distances accordingly.
+1. Validate surfaces before creating weights. We currently don't have a system for superimposing gradients. 
