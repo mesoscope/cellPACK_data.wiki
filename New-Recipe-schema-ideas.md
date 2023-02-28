@@ -270,16 +270,16 @@ Proposed changes:
 {
     "gradient": {
         "mode": "surface"
-    },
-    "mode_settings":{
-        "object": "nucleus",
-        "scale_distances_between": [
-            "name_of_end_surface_1",
-            "nucleus", // if the object itself is in this list, scale to object center
-            "name_of_end_surface_2",
-            "..."
+        "mode_settings":{
+            "object": "nucleus",
+            "scale_distances_between": [
+                "name_of_end_surface_1",
+                "nucleus", // if the object itself is in this list, scale to object center
+                "name_of_end_surface_2",
+                "..."
         ] // If only one value is provided, just scale to that surface, all other grid points get 0 weight
     }
+   }
 }
 ```
 1. Do the extra scaling calculations while initializing gradients instead of in `Compartment.py`?
