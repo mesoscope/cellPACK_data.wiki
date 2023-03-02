@@ -285,3 +285,8 @@ Proposed changes:
 1. Do the extra scaling calculations while initializing gradients instead of in `Compartment.py`?
     1. Consider pulling in gradient options into `Compartment.py` to calculate distances accordingly.
 1. Validate surfaces before creating weights. We currently don't have a system for superimposing gradients. 
+
+
+03/02/2023
+Note in directional gradient:
+1. This mode creates a plane using the `center` and `direction`. Perpendicular distance of the grid points from this plane are used to calculate weights.
